@@ -17,7 +17,7 @@
   "dependencies": {
     "@mapbox/vector-tile": "^3.0.0",
     "fs": "0.0.1-security",
-    "pbf": "^4.0.1",
+    "pbf": "^5.2.1",
     "prettier": "^3.10.1",
     "sqlite3": "^6.0.1",
     "zlib": "^1.0.5"
